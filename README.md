@@ -1,5 +1,5 @@
 
-# Storage Estimator
+# Storage Estimator - Feature Version
 
 ## Purpose
 This program calculates total storage and file transfer time.
